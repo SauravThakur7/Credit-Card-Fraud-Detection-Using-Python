@@ -1,18 +1,5 @@
 <p align="center">
   <h1>Credit-Card-Fraud-Detection-Using-Python</h1>
-  <p align="center">
-    Safeguarding financial transactions with advanced, Python-powered fraud detection.
-  </p>
-  <p align="center">
-    <a href="https://github.com/your-username/Credit-Card-Fraud-Detection-Using-Python/actions/workflows/build.yml" alt="Build Status">
-      <img src="https://img.shields.io/github/actions/workflow/status/your-username/Credit-Card-Fraud-Detection-Using-Python/build.yml?branch=main&label=Build&style=flat-square" /></a>
-    <a href="https://github.com/your-username/Credit-Card-Fraud-Detection-Using-Python/blob/main/LICENSE" alt="License">
-      <img src="https://img.shields.io/github/license/your-username/Credit-Card-Fraud-Detection-Using-Python?color=blue&style=flat-square" /></a>
-    <a href="https://github.com/your-username/Credit-Card-Fraud-Detection-Using-Python/pulls" alt="PRs Welcome">
-      <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" /></a>
-    <a href="https://github.com/your-username/Credit-Card-Fraud-Detection-Using-Python/stargazers" alt="Stars">
-      <img src="https://img.shields.io/github/stars/your-username/Credit-Card-Fraud-Detection-Using-Python?style=flat-square&color=yellow" /></a>
-  </p>
 </p>
 
 ---
